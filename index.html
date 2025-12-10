@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>그냥 사과 이야기</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden; 
+            font-family: 'Pretendard', sans-serif;
+        }
+
+        /* 책의 전체 틀 */
+        .book-container {
+            /* 책 전체 그림자 */
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5); 
+            border-radius: 5px;
+        }
+
+        /* 페이지 크기 설정: 1015 x 746px 비율 유지 (850x624) */
+        #book {
+            width: 850px; 
+            height: 624px; 
+        }
+
+        /* 각 페이지 스타일 */
+        .page {
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            padding: 0;
+            
+            /* ***** 페이지 자체에 그림자 추가 (접히는 부분 입체감) ***** */
+            box-shadow: 0 0 10px rgba(0,0,0,0.1); 
+        }
+
+        /* 페이지 안의 동영상 스타일 */
+        .page video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+        }
+        
+        /* 표지 텍스트 스타일 */
+        .cover-text {
+            position: absolute;
+            color: white;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="book" class="book-container">
+        
+        <div class="page" data-density="hard">
+            <video src="그냥 사과 이야기00000000.mov" autoplay loop muted playsinline></video>
+            <div class="cover-text">
+                <h2>그냥 사과 이야기</h2>
+                <p>클릭하여 시작!</p>
+            </div>
+        </div>
+
+        <div class="page"><video src="그냥 사과 이야기00000055.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000145.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000230.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000300.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기gs00000385.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000465.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000545.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000630.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000700.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000785.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000875.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00000945.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001035.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001120.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001200.mov" autoplay loop muted playsinline></video></</div>
+
+        <div class="page"><video src="그냥 사과 이야기00001275.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001380.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001495.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001585.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001685.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001760.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001850.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00001925.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002020.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002110.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002200.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002280.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002370.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002455.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002550.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002660.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002765.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002860.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00002960.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003050.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003145.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003145.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003235.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003420.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003505.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003590.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003675.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003760.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003850.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00003945.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004035.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004130.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004210.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004295.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004380.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004465.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004550.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004640.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004740.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004830.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00004925.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00005015.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page"><video src="그냥 사과 이야기00005105.mov" autoplay loop muted playsinline></video></div>
+
+        <div class="page" data-density="hard">
+            <video src="그냥 사과 이야기00005195.mov" autoplay loop muted playsinline></video>
+            <div style="text-align:center; position:absolute; color:white; background:rgba(0, 0, 0, 0.5); padding: 10px 20px; border-radius: 5px;">
+                <h3>완독 감사합니다!</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/page-flip/dist/js/page-flip.browser.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const pageFlip = new St.PageFlip(document.getElementById('book'), {
+                width: 850, 
+                height: 624, 
+                size: 'stretch',
+                showCover: true,
+                mobileScrollSupport: false 
+            });
+
+            // 페이지 요소들을 로드
+            pageFlip.loadFromHTML(document.querySelectorAll('.page'));
+        });
+    </script>
+</body>
+</html>
